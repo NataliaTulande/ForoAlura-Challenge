@@ -1,5 +1,4 @@
 <h1><img align="center" width="50" src="https://user-images.githubusercontent.com/91544872/209678377-70b50b21-33de-424c-bed8-6a71ef3406ff.png"> Foro Alura ChallengeONE 
-   <img align="right" src="https://img.shields.io/badge/STATUS-FINALIZADO-darkgreen">
 </h1> <br>
 
 <p align="left">API REST usando Spring. <br>
@@ -24,7 +23,6 @@ La API debe permitir:
 
 ## Tecnologías utilizadas:
 
-  <img align="center" width="20" src="https://github.com/gfCrova/ForoAlura_ChallengeONE/assets/103906625/395cf392-5c85-48cb-9678-0eea72c4c62d"> [IntelliJ](https://www.jetbrains.com/es-es/idea/)  
   * IntelliJ
   * Java
   * MySQL
